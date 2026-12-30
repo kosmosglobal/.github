@@ -1,34 +1,29 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KoSpace-Corp/.github/main/images/open-source.png" alt="KoSpace: an ecosystem of open-source apps built together" width="100%">
-</p>
+<img align="right" width="172" src="../images/sphere.svg" alt="Kosmos Global">
 
-## Mission
+# Kosmos Global
 
-Make everyday work faster, simpler and free.
+**Open-source developer tools and open-core software.**
 
-KoSpace builds open-source products for the tools you use every day.
-Every line of code is public. Every product is built to work with the others.
+We build tools that help developers inspect binaries, analyze code, and clean up systems.
 
-## Principles
+<br clear="right">
 
-- **Open by default.** Code, roadmap and decisions are public.
-- **Built for daily use.** If it doesn't save time every day, it doesn't ship.
-- **One ecosystem.** Our apps share design, data formats and conventions.
-- **Fast iteration.** Ship, learn, improve.
+### Background
+Started as standalone utilities for binary analysis and device cleanup, and grew into a single organization to keep open-source developer tools and open-core products separated. Maintained by [@d1koot](https://github.com).
 
-## Get Involved
+### Structure
+Every repository in this organization belongs to one of two tracks (filterable by GitHub topics):
 
-Open communities are building great software together, and there are
-plenty of "good first issue" tasks waiting for you.
+* **`kospace` (Open Source):** On-demand developer utilities, static analysis pipelines, and system cleanup tools (Python, C/C++).
+* **`flintry` (Open Core):** Purpose-built software designed to solve specific problems better rather than cloning existing tools (TypeScript, C#, Web). Open core with proprietary modules where required.
 
-- [Explore our projects](https://github.com/orgs/KoSpace-Corp/repositories)
-- [Find a good first issue](https://github.com/issues?q=org%3AKoSpace-Corp+label%3A%22good+first+issue%22+is%3Aopen)
-- Use the issues of the specific repository to ask questions about a project.
+### Standards
+* **Versioning & Commits:** Semantic Versioning (`vX.Y.Z`) and [Conventional Commits](https://conventionalcommits.org).
+* **Security:** Strict CSP headers on web endpoints and isolated execution for untrusted binary inputs.
+* **Licensing:** Legacy libraries and CLI tools use **MIT**; web infrastructure and newer standalone software use **GNU GPLv3** where copyleft is required.
+* **Releases:** Nothing is tagged as stable until it runs end-to-end without manual workarounds.
 
-## Connect
-
-[Email](support@kosmos.com)
-
----
-
-<sub>All products are open source. Licensed under MIT unless stated otherwise.</sub>
+### Links
+* **Portal:** [kosmos.day](https://kosmos.day)
+* **Repositories:** [github.com](https://github.com/globalkosmos)
+* **Legal & Contact:** [Privacy](https://privacy.kosmos.day) · [Terms](https://terms.kosmos.day) · `support@kosmos.day`
