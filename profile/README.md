@@ -4,7 +4,7 @@
 
 **Open-source developer tools and open-core software.**
 
-We build tools that help developers inspect binaries, analyze code, and clean up systems.
+Software and utilities for binary inspection, code analysis, and system cleanup.
 
 <br clear="right">
 
